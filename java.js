@@ -1,7 +1,7 @@
 let numB = +prompt("Введите число");
 if (numB === 1) {
     alert("1 banana");
-} else if (numA > 1) {
+} else if (numB > 1) {
     alert(numB + " bananas");
 }
 
